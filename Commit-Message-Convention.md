@@ -1,0 +1,6 @@
+* **feat**(scope): (new feature, e.g. new functionality, new file, etc.)
+* **fix**(scope): (bug fixes)
+* **doc**(scope): (changes to the documentation)
+* **style**(scope): (e.g. formatting, missing semicolons, etc.; no production code change)
+* **refactor**(scope): (refactoring production code, e.g. renaming a variable, moving files, etc.)
+* **chore**(scope): (updating grunt tasks etc.; no production code change)
